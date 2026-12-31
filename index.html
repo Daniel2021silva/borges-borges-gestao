@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Sistema de gestão empresarial Borges & Borges Construções."
+    >
+
+    <meta name="theme-color" content="#173b2e">
+
+    <title>Borges & Borges | Gestão Empresarial</title>
+
+    <!-- CSS PRINCIPAL -->
+    <link rel="stylesheet" href="./css/style.css">
+
+    <!-- FONTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+    <!-- APLICAÇÃO -->
+    <div id="app-view" class="app-view hidden">
+
+        <!-- SIDEBAR -->
+        <aside id="sidebar" class="sidebar">
+
+            <div class="sidebar-brand">
+                <div class="brand-symbol">
+                    B<span>&</span>B
+                </div>
+
+                <div class="brand-text">
+                    <strong>BORGES & BORGES</strong>
+                    <span>GESTÃO EMPRESARIAL</span>
+                </div>
+            </div>
+
+            <div class="sidebar-divider"></div>
+
+            <div class="sidebar-section-label">
+                MENU PRINCIPAL
+            </div>
+
+            <nav class="sidebar-navigation" aria-label="Navegação principal">
+
+                <button
+                    type="button"
+                    class="nav-item active"
+                    data-page="dashboard"
+                    aria-current="page"
+                >
+                    <span class="nav-icon">▦</span>
+                    <span>Visão geral</span>
+                </button>
+
+                <button type="button" class="nav-item" data-page="obras">
+                    <span class="nav-icon">⌂</span>
+                    <span>Obras</span>
+                </button>
+
+                <button type="button" class="nav-item" data-page="orcamentos">
+                    <span class="nav-icon">▤</span>
+                    <span>Orçamentos</span>
+                </button>
+
+                <button type="button" class="nav-item" data-page="financeiro">
+                    <span class="nav-icon">R$</span>
+                    <span>Financeiro</span>
+                </button>
+
+                <div class="sidebar-divider"></div>
+
+                <div class="sidebar-section-label">CADASTROS</div>
+
+                <button type="button" class="nav-item" data-page="clientes">
+                    <span class="nav-icon">♙</span>
+                    <span>Clientes</span>
+                </button>
+
+                <button type="button" class="nav-item" data-page="fornecedores">
+                    <span class="nav-icon">▣</span>
+                    <span>Fornecedores</span>
+                </button>
+
+                <button type="button" class="nav-item" data-page="documentos">
+                    <span class="nav-icon">▧</span>
+                    <span>Documentos</span>
+                </button>
+
+                <div class="sidebar-divider"></div>
+
+                <div class="sidebar-section-label">GESTÃO</div>
+
+                <button type="button" class="nav-item" data-page="relatorios">
+                    <span class="nav-icon">▥</span>
+                    <span>Relatórios</span>
+                </button>
+
+            </nav>
+
+            <!-- RODAPÉ SIDEBAR -->
+            <div class="sidebar-footer">
+
+                <div class="sidebar-user">
+
+                    <div class="user-avatar">BB</div>
+
+                    <div class="user-info">
+                        <strong>Administrador</strong>
+                        <span id="user-email">Administrador</span>
+                    </div>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="sidebar-logout"
+                    data-action="logout"
+                    title="Voltar ao painel"
+                    aria-label="Voltar ao painel"
+                >
+                    ↪
+                </button>
+
+            </div>
+
+        </aside>
+
+        <!-- ÁREA PRINCIPAL -->
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div class="topbar-left">
+
+                    <button
+                        type="button"
+                        class="mobile-menu-button"
+                        data-toggle-sidebar
+                        aria-label="Abrir menu"
+                        aria-expanded="false"
+                    >
+                        ☰
+                    </button>
+
+                    <div class="page-heading">
+
+                        <span class="page-eyebrow">
+                            BORGES & BORGES CONSTRUÇÕES
+                        </span>
+
+                        <h1 id="page-title">Visão geral</h1>
+
+                    </div>
+
+                </div>
+
+                <div class="topbar-right">
+
+                    <div class="topbar-status">
+                        <span class="status-indicator"></span>
+                        Sistema local
+                    </div>
+
+                    <div class="topbar-avatar">BB</div>
+
+                </div>
+
+            </header>
+
+            <!-- CONTEÚDO CONTROLADO PELO APP.JS -->
+            <section
+                id="page-content"
+                class="page-content"
+                aria-live="polite"
+            >
+                <!-- Renderização dinâmica pelo app.js -->
+            </section>
+
+            <footer class="app-footer">
+                <span>© 2026 Borges & Borges Construções</span>
+                <span>Gestão Empresarial</span>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <!-- SOBREPOSIÇÃO MOBILE -->
+    <div
+        class="sidebar-overlay"
+        data-action="close-sidebar"
+        aria-hidden="true"
+    ></div>
+
+    <!-- BIBLIOTECA DE GRÁFICOS -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+
+    <!-- JAVASCRIPT PRINCIPAL -->
+    <script src="./app.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,22 @@
+# Credenciais e configurações privadas
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependências
+node_modules/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backups e arquivos temporários
+*.bak
+*.tmp
+*.log
+
+# Configurações locais do VS Code
+.vscode/
